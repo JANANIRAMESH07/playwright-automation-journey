@@ -1,0 +1,40 @@
+1. What is Playwright?
+Definition:
+
+Playwright is an open-source automation framework developed by Microsoft that is used to automate web browsers for end-to-end testing.
+
+In simple words, Playwright helps us control a browser through code instead of manually performing actions.
+
+For example, imagine you are testing the Zomato website.
+
+Normally, a manual tester would:
+1. Open the browser.
+2. Navigate to Zomato.
+3. Search for a restaurant.
+4. Click on the restaurant.
+5. Add food to the cart.
+6. Verify whether the order details are correct.
+
+2. Why do we use Playwright?
+Playwright is used to reduce repetitive manual testing and automate browser-based test scenarios.
+
+Some important uses:
+- Automation testing: Automatically performs user actions on websites.
+- End-to-end testing: Tests complete user workflows from beginning to end.
+- Cross-browser testing: Tests applications across Chromium, Firefox and WebKit.
+- Regression testing: Re-executes existing test scenarios after application changes.
+- UI testing: Checks buttons, links, text fields, dropdowns and other webpage elements.
+- Multi-tab testing: Handles multiple browser tabs and windows.
+
+
+3. What is Selenium?
+Definition:
+
+Selenium is an open-source browser automation framework used to automate web applications for testing.
+
+It supports multiple programming languages, including Java, Python, C#, JavaScript and Ruby.
+
+Selenium commonly uses WebDriver to communicate with and control browsers.
+
+Main Differences
+Playwright and Selenium are both browser automation tools. Playwright provides built-in auto-waiting and convenient browser context management, making it a useful choice for modern web automation.
