@@ -48,5 +48,5 @@ A Page represents an individual browser tab.
 
 
 
-**Example of creating context and page is in browser.js file**
+**Example of creating context and page is in tests/browser.js file**
 
