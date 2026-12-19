@@ -58,6 +58,7 @@ const { expect } = require("@playwright/test");
 
          await expect(page).toHaveURL(/inventory.html/);
             console.log("Test passed");
+            page.pause();
 
     }
     catch (error) {
